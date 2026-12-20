@@ -15,7 +15,7 @@ I build full-stack web applications and APIs at **Klaimify**, working across Rea
 
 I have a B.Tech in Computer Science (Data Science), so I also enjoy machine learning, and I'm now exploring **Agentic AI** and how it fits into everyday software products.
 
-Based in Raipur, Chhattisgarh. **Open to SDE / Full-Stack roles in Bangalore.**
+Based in Raipur, Chhattisgarh. **Open to SDE / Full-Stack roles in Bangalore, Hydrabad, Pune, Delhi .**
 
 ---
 
