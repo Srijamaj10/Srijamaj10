@@ -71,7 +71,7 @@ Based in Raipur, Chhattisgarh. **Open to SDE / Full-Stack roles in Bangalore.**
   </tr>
 </table>
 
-> Next up: a full-stack project (Next.js + FastAPI + SQL) and an Agentic AI project. [Add links once they are public.]
+
 
 ---
 
